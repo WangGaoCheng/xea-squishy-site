@@ -1,7 +1,13 @@
 User-agent: *
 Allow: /
 
-# Explicitly allow AI Search & GEO retrieval crawlers (Aleyda Solis / 2026 GEO best practice)
+# Explicitly allow major search & AI/GEO retrieval crawlers
+User-agent: bingbot
+Allow: /
+
+User-agent: Applebot
+Allow: /
+
 User-agent: OAI-SearchBot
 Allow: /
 
